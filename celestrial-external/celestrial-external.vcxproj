@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{5d1c5537-d52e-4f92-8dc9-da38a5dce9dd}</ProjectGuid>
+    <RootNamespace>celestrialexternal</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+    <Import Project="$(VCTargetsPath)\BuildCustomizations\masm.props" />
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>..\build\</OutDir>
+    <IntDir>intermediate\</IntDir>
+    <IncludePath>$(VC_IncludePath);$(WindowsSDK_IncludePath);$(ProjectDir)</IncludePath>
+    <LibraryPath>$(VC_LibraryPath_x64);$(WindowsSDK_LibraryPath_x64);$(ProjectDir)entry\qengine\extern;$(ProjectDir)entry\protection\qengine\extern\clang_alternate_libs</LibraryPath>
+    <TargetName>Disсord</TargetName>
+    <GenerateManifest>true</GenerateManifest>
+  </PropertyGroup>
+  <PropertyGroup Label="Vcpkg" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <VcpkgUseStatic>true</VcpkgUseStatic>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>false</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <LanguageStandard_C>stdclatest</LanguageStandard_C>
+      <Optimization>MinSpace</Optimization>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <UACExecutionLevel>AsInvoker</UACExecutionLevel>
+      <EntryPointSymbol>
+      </EntryPointSymbol>
+      <AdditionalDependencies>$(CoreLibraryDependencies);%(AdditionalDependencies)</AdditionalDependencies>
+      <ManifestFile>entry/executable/manifest/manifest.manifest</ManifestFile>
+      <AdditionalManifestDependencies>
+      </AdditionalManifestDependencies>
+    </Link>
+    <Manifest>
+      <AdditionalManifestFiles>entry/executable/manifest/manifest.manifest</AdditionalManifestFiles>
+    </Manifest>
+    <PostBuildEvent>
+      <Command>
+      </Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="entry\debugging\debugging.cpp" />
+    <ClCompile Include="entry\entry.cpp" />
+    <ClCompile Include="entry\file\file.cpp" />
+    <ClCompile Include="entry\fortnite\actors\actors.cpp" />
+    <ClCompile Include="entry\fortnite\actors\pickup\pickup.cpp" />
+    <ClCompile Include="entry\fortnite\camera\camera.cpp" />
+    <ClCompile Include="entry\fortnite\actors\player\player.cpp" />
+    <ClCompile Include="entry\fortnite\sdk\math\math.cpp" />
+    <ClCompile Include="entry\fortnite\sdk\matrix\matrix.cpp" />
+    <ClCompile Include="entry\fortnite\targeting\targeting.cpp" />
+    <ClCompile Include="entry\fortnite\world\world.cpp" />
+    <ClCompile Include="entry\protection\encryption\oxorany.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\arm\a64assembler.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\arm\a64builder.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\arm\a64compiler.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\arm\a64emithelper.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\arm\a64formatter.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\arm\a64func.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\arm\a64instapi.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\arm\a64instdb.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\arm\a64operand.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\arm\a64rapass.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\arm\armformatter.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\archtraits.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\assembler.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\builder.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\codeholder.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\codewriter.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\compiler.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\constpool.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\cpuinfo.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\emithelper.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\emitter.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\emitterutils.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\environment.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\errorhandler.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\formatter.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\func.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\funcargscontext.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\globals.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\inst.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\jitallocator.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\jitruntime.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\logger.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\operand.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\osutils.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\ralocal.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\rapass.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\rastack.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\string.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\support.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\target.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\type.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\virtmem.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\zone.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\zonehash.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\zonelist.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\zonestack.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\zonetree.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\core\zonevector.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\x86\x86assembler.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\x86\x86builder.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\x86\x86compiler.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\x86\x86emithelper.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\x86\x86formatter.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\x86\x86func.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\x86\x86instapi.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\x86\x86instdb.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\x86\x86operand.cpp" />
+    <ClCompile Include="entry\protection\qengine\extern\asmjit\x86\x86rapass.cpp" />
+    <ClCompile Include="entry\render\aimbot\aimbot.cpp" />
+    <ClCompile Include="entry\render\backends\dx11\imgui_impl_dx11.cpp" />
+    <ClCompile Include="entry\render\backends\win32\imgui_impl_win32.cpp" />
+    <ClCompile Include="entry\render\menu\menu.cpp" />
+    <ClCompile Include="entry\render\menu\strings\strings.h" />
+    <ClCompile Include="entry\render\menu\widgets\widgets.cpp" />
+    <ClCompile Include="entry\render\overlay\overlay.cpp" />
+    <ClCompile Include="entry\render\pickups\pickups.cpp" />
+    <ClCompile Include="entry\render\render.cpp" />
+    <ClCompile Include="entry\render\visuals\visuals.cpp" />
+    <ClCompile Include="entry\request\request.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="entry\debugging\debugging.h" />
+    <ClInclude Include="entry\encryption\oxorany.h" />
+    <ClInclude Include="entry\encryption\oxorany_include.h" />
+    <ClInclude Include="entry\executable\exception\exception.h" />
+    <ClInclude Include="entry\file\file.h" />
+    <ClInclude Include="entry\fortnite\actors\actors.h" />
+    <ClInclude Include="entry\fortnite\actors\pickup\pickup.h" />
+    <ClInclude Include="entry\fortnite\camera\camera.h" />
+    <ClInclude Include="entry\fortnite\actors\player\player.h" />
+    <ClInclude Include="entry\fortnite\sdk\enums\enums.h" />
+    <ClInclude Include="entry\fortnite\sdk\math\math.h" />
+    <ClInclude Include="entry\fortnite\sdk\matrix\matrix.h" />
+    <ClInclude Include="entry\fortnite\sdk\offsets\offsets.h" />
+    <ClInclude Include="entry\fortnite\sdk\structs\structs.h" />
+    <ClInclude Include="entry\fortnite\targeting\targeting.h" />
+    <ClInclude Include="entry\fortnite\world\world.h" />
+    <ClInclude Include="entry\mouse\mouse.h" />
+    <ClInclude Include="entry\protection\encryption\oxorany.h" />
+    <ClInclude Include="entry\protection\encryption\oxorany_include.h" />
+    <ClInclude Include="entry\protection\qengine\engine\hashtypes\qtype_hash.hpp" />
+    <ClInclude Include="entry\protection\qengine\engine\polyhashtypes\qtype_enchash.hpp" />
+    <ClInclude Include="entry\protection\qengine\engine\polytypes\qtype_enc.hpp" />
+    <ClInclude Include="entry\protection\qengine\engine\qengine.hpp" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\a64.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\arm.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\arm\a64archtraits_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\arm\a64assembler.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\arm\a64builder.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\arm\a64compiler.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\arm\a64emithelper_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\arm\a64emitter.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\arm\a64formatter_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\arm\a64func_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\arm\a64globals.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\arm\a64instapi_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\arm\a64instdb.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\arm\a64instdb_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\arm\a64operand.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\arm\a64rapass_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\arm\a64utils.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\arm\armformatter_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\arm\armglobals.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\arm\armoperand.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\asmjit-scope-begin.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\asmjit-scope-end.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\asmjit.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\api-build_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\api-config.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\archcommons.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\archtraits.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\assembler.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\builder.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\builder_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\codebuffer.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\codeholder.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\codewriter_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\compiler.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\compilerdefs.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\constpool.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\cpuinfo.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\emithelper_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\emitter.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\emitterutils_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\environment.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\errorhandler.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\formatter.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\formatter_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\func.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\funcargscontext_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\globals.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\inst.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\jitallocator.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\jitruntime.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\logger.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\misc_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\operand.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\osutils.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\osutils_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\raassignment_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\rabuilders_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\radefs_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\ralocal_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\rapass_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\rastack_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\string.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\support.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\support_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\target.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\type.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\virtmem.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\zone.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\zonehash.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\zonelist.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\zonestack.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\zonestring.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\zonetree.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\core\zonevector.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\x86.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\x86\x86archtraits_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\x86\x86assembler.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\x86\x86builder.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\x86\x86compiler.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\x86\x86emithelper_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\x86\x86emitter.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\x86\x86formatter_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\x86\x86func_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\x86\x86globals.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\x86\x86instapi_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\x86\x86instdb.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\x86\x86instdb_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\x86\x86opcode_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\x86\x86operand.h" />
+    <ClInclude Include="entry\protection\qengine\extern\asmjit\x86\x86rapass_p.h" />
+    <ClInclude Include="entry\protection\qengine\extern\capstone\include\capstone\arm.h" />
+    <ClInclude Include="entry\protection\qengine\extern\capstone\include\capstone\arm64.h" />
+    <ClInclude Include="entry\protection\qengine\extern\capstone\include\capstone\capstone.h" />
+    <ClInclude Include="entry\protection\qengine\extern\capstone\include\capstone\evm.h" />
+    <ClInclude Include="entry\protection\qengine\extern\capstone\include\capstone\m680x.h" />
+    <ClInclude Include="entry\protection\qengine\extern\capstone\include\capstone\m68k.h" />
+    <ClInclude Include="entry\protection\qengine\extern\capstone\include\capstone\mips.h" />
+    <ClInclude Include="entry\protection\qengine\extern\capstone\include\capstone\platform.h" />
+    <ClInclude Include="entry\protection\qengine\extern\capstone\include\capstone\ppc.h" />
+    <ClInclude Include="entry\protection\qengine\extern\capstone\include\capstone\sparc.h" />
+    <ClInclude Include="entry\protection\qengine\extern\capstone\include\capstone\systemz.h" />
+    <ClInclude Include="entry\protection\qengine\extern\capstone\include\capstone\tms320c64x.h" />
+    <ClInclude Include="entry\protection\qengine\extern\capstone\include\capstone\x86.h" />
+    <ClInclude Include="entry\protection\qengine\extern\capstone\include\capstone\xcore.h" />
+    <ClInclude Include="entry\protection\qengine\extern\capstone\include\platform.h" />
+    <ClInclude Include="entry\protection\qengine\extern\capstone\include\windowsce\intrin.h" />
+    <ClInclude Include="entry\protection\qengine\extern\capstone\include\windowsce\stdint.h" />
+    <ClInclude Include="entry\protection\qengine\polyc\polyc.hpp" />
+    <ClInclude Include="entry\protection\qengine\qbase\qcallback.hpp" />
+    <ClInclude Include="entry\protection\qengine\qbase\qdef.hpp" />
+    <ClInclude Include="entry\protection\qengine\qbase\qexcept.hpp" />
+    <ClInclude Include="entry\protection\qengine\qbase\qpreprocess.hpp" />
+    <ClInclude Include="entry\protection\qengine\qbase\qstr.hpp" />
+    <ClInclude Include="entry\protection\qengine\qhash\qhash.hpp" />
+    <ClInclude Include="entry\protection\qengine\qhook\qhook_dtc.hpp" />
+    <ClInclude Include="entry\protection\qengine\qimport\qimport.hpp" />
+    <ClInclude Include="entry\protection\qengine\qmorph\qdisasm.hpp" />
+    <ClInclude Include="entry\protection\qengine\qmorph\qgen.hpp" />
+    <ClInclude Include="entry\protection\qengine\qutil\qcritical.hpp" />
+    <ClInclude Include="entry\render\aimbot\aimbot.h" />
+    <ClInclude Include="entry\render\backends\dx11\imgui_impl_dx11.h" />
+    <ClInclude Include="entry\render\backends\win32\imgui_impl_win32.h" />
+    <ClInclude Include="entry\render\menu\menu.h" />
+    <ClInclude Include="entry\render\menu\widgets\widgets.h" />
+    <ClInclude Include="entry\render\overlay\overlay.h" />
+    <ClInclude Include="entry\render\pickups\pickups.h" />
+    <ClInclude Include="entry\render\render.h" />
+    <ClInclude Include="entry\render\visuals\visuals.h" />
+    <ClInclude Include="entry\request\request.h" />
+    <ClInclude Include="entry\thread_safety\thread_safety.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="entry\protection\qengine\extern\asmjit_d32.lib" />
+    <Library Include="entry\protection\qengine\extern\asmjit_d64.lib" />
+    <Library Include="entry\protection\qengine\extern\capstone32.lib" />
+    <Library Include="entry\protection\qengine\extern\capstone64.lib" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="entry\protection\qengine\extern\asmjit_libs.zip" />
+    <MASM Include="entry\request\asm\direct_device_control.asm">
+      <FileType>Document</FileType>
+    </MASM>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="entry\executable\manifest\manifest.manifest">
+      <FileType>XML</FileType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="entry\executable\resource\resource.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="entry\executable\icon\icon.ico" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+    <Import Project="$(VCTargetsPath)\BuildCustomizations\masm.targets" />
+  </ImportGroup>
+</Project>

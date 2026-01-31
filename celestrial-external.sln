@@ -1,0 +1,45 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "celestrial-external", "celestrial-external\celestrial-external.vcxproj", "{5D1C5537-D52E-4F92-8DC9-DA38A5DCE9DD}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "celestrial-driver", "celestrial-driver\celestrial-driver.vcxproj", "{CD141882-2B68-BF89-4050-E9C4504D3598}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5D1C5537-D52E-4F92-8DC9-DA38A5DCE9DD}.Debug|x64.ActiveCfg = Debug|x64
+		{5D1C5537-D52E-4F92-8DC9-DA38A5DCE9DD}.Debug|x64.Build.0 = Debug|x64
+		{5D1C5537-D52E-4F92-8DC9-DA38A5DCE9DD}.Debug|x86.ActiveCfg = Debug|Win32
+		{5D1C5537-D52E-4F92-8DC9-DA38A5DCE9DD}.Debug|x86.Build.0 = Debug|Win32
+		{5D1C5537-D52E-4F92-8DC9-DA38A5DCE9DD}.Release|x64.ActiveCfg = Release|x64
+		{5D1C5537-D52E-4F92-8DC9-DA38A5DCE9DD}.Release|x64.Build.0 = Release|x64
+		{5D1C5537-D52E-4F92-8DC9-DA38A5DCE9DD}.Release|x86.ActiveCfg = Release|Win32
+		{5D1C5537-D52E-4F92-8DC9-DA38A5DCE9DD}.Release|x86.Build.0 = Release|Win32
+		{CD141882-2B68-BF89-4050-E9C4504D3598}.Debug|x64.ActiveCfg = Debug|x64
+		{CD141882-2B68-BF89-4050-E9C4504D3598}.Debug|x64.Build.0 = Debug|x64
+		{CD141882-2B68-BF89-4050-E9C4504D3598}.Debug|x64.Deploy.0 = Debug|x64
+		{CD141882-2B68-BF89-4050-E9C4504D3598}.Debug|x86.ActiveCfg = Debug|x64
+		{CD141882-2B68-BF89-4050-E9C4504D3598}.Debug|x86.Build.0 = Debug|x64
+		{CD141882-2B68-BF89-4050-E9C4504D3598}.Debug|x86.Deploy.0 = Debug|x64
+		{CD141882-2B68-BF89-4050-E9C4504D3598}.Release|x64.ActiveCfg = Release|x64
+		{CD141882-2B68-BF89-4050-E9C4504D3598}.Release|x64.Build.0 = Release|x64
+		{CD141882-2B68-BF89-4050-E9C4504D3598}.Release|x64.Deploy.0 = Release|x64
+		{CD141882-2B68-BF89-4050-E9C4504D3598}.Release|x86.ActiveCfg = Release|x64
+		{CD141882-2B68-BF89-4050-E9C4504D3598}.Release|x86.Build.0 = Release|x64
+		{CD141882-2B68-BF89-4050-E9C4504D3598}.Release|x86.Deploy.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9AAC9E73-C582-4A6D-AC6A-A378D24CC13B}
+	EndGlobalSection
+EndGlobal
